@@ -1,11 +1,11 @@
 //import TelaPrincipal from './pages/TelaPrincipal'
 import './App.css'
-import TelaEstruturas from './pages/TelaEstruturas';
+import ExibirEstruturas from './pages/ExibirEstruturas';
 
 function App() {
   
   return (
-    <TelaEstruturas/>
+    <ExibirEstruturas/>
   )
 }
 

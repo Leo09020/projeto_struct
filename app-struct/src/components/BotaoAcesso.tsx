@@ -2,12 +2,13 @@ import '../App.css'
 
 interface tipoAcesso{
     nome: string
+    onclick(): void
 }
 
-function BotaoAcesso({nome}:tipoAcesso){
+function BotaoAcesso({nome, onclick}:tipoAcesso){
 
     return (
-        <button>{nome}</button>
+        <button type='button' onClick={onclick}>{nome}</button>
     )
 
 }
